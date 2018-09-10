@@ -12,6 +12,7 @@ From admin PowerShell
 choco install vscode -y
 choco install git.install -y
 choco install nodejs.install -y
+choco install yarn -y
 choco install docker-for-windows -y
 choco install googlechrome -y
 choco install firefox -y
