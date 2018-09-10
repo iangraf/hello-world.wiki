@@ -52,7 +52,7 @@ In your terminal application enter, `git config --global user.email your_email@e
 2. Perform an operation that normally requires you to enter your password, like `git push`. Then, enter your password when prompted, and you shouldn’t have to enter it again.
 
 ## VS Code extensions
-- Vetur
+- Vue.js Extension Pack
 
 ## Chrome plugins
 - Vue.js devtools
